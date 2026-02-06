@@ -86,15 +86,6 @@ print(f"Distances from source: {distances}")
 # Output: [0.0, 1.0, 4.0, 3.0]
 ```
 
-## Algorithm Details
-
-See [ALGORITHM.md](ALGORITHM.md) for a detailed explanation of:
-- The Lemma 3.3 data structure
-- The FindPivots procedure
-- The recursive BMSSP algorithm
-- Complexity analysis
-
-
 The tests use transportation network benchmarks from the [Transportation Networks](https://github.com/bstabler/TransportationNetworks) repository.
 
 ## Performance
@@ -138,3 +129,4 @@ Contributions are welcome! Please:
 
 - Original algorithm by Duan, Mao, Mao, Shu, and Yin
 - Transportation network test data from [bstabler/TransportationNetworks](https://github.com/bstabler/TransportationNetworks)
+
